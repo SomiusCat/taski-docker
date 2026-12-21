@@ -16,7 +16,7 @@ jobs:
         # ведь эта база будет работать только во время выполнения тестов
         env:
           POSTGRES_USER: django_user
-          POSTGRES_PASSWORD: <PASSWORD>
+          POSTGRES_PASSWORD: 123123
           POSTGRES_DB: django_db
         ports:
           - 5432:5432
@@ -40,7 +40,7 @@ jobs:
       # Добавляем env-переменные для доступа к БД
       env:
         POSTGRES_USER: django_user
-        POSTGRES_PASSWORD: <PASSWORD>
+        POSTGRES_PASSWORD: 123123
         POSTGRES_DB: django_db
         # Сервер БД запущен в Docker, но его порт перенаправлен на хост,
         # поэтому подключаемся к 127.0.0.1:5432
